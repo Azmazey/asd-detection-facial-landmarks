@@ -1,0 +1,22 @@
+{
+  "best_baseline": "ViT + SE Attention",
+  "status": "lengkap",
+  "seeds_lengkap": [
+    42,
+    43,
+    44
+  ],
+  "runs": 90,
+  "mean_f1": {
+    "ResNet-18": 0.8324,
+    "Vanilla ViT": 0.8622,
+    "ViT + SE Attention": 0.8639
+  },
+  "catatan": "Selisih ViT + SE Attention vs Vanilla ViT: +0.0017 (p Wilcoxon 0.6850); belum signifikan, pertimbangkan diskusi dengan mentor.",
+  "fold_fingerprint": {
+    "42": "35e850dd07",
+    "43": "4ddeca0394",
+    "44": "93316223c0"
+  },
+  "sklearn": "1.6.1"
+}
